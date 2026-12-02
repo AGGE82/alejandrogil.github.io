@@ -2,19 +2,19 @@
 /*fonts*/
 @font-face {
     font-family: Lastica;
-    src: url("/fonts/FontsFree-Net-Lastica.ttf");
+    src: url("../fonts/FontsFree-Net-Lastica.ttf");
 }
 @font-face {
     font-family: TT Interphases;
-    src: url("/fonts/FontsFree-Net-TTInterfaces-Medium.ttf");
+    src: url("../fonts/FontsFree-Net-TTInterfaces-Medium.ttf");
 }
 @font-face {
     font-family: Anonymous Pro;
-    src: url("/fonts/AnonymousPro-Regular.ttf");
+    src: url("../fonts/AnonymousPro-Regular.ttf");
 }
 @font-face {
     font-family: Inter;
-    src: url("/fonts/Inter-VariableFont_slnt,wght.ttf");
+    src: url("../fonts/Inter-VariableFont_slnt\,wght.ttf");
 }
 
 body{
