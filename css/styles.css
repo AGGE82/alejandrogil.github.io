@@ -18,17 +18,24 @@
 }
 
 body{
-    background-color: #707070;
+    background-color: #1E1E24;
 }
 
 nav{
-    position:sticky;
-    top: 0;
+    position: absolute;
+    z-index: 2;
+    bottom: 16px;
+
     display: flex;
-    justify-content: space-between;
+    flex-direction: row-reverse;
+    justify-content: space-around;
+    align-content: center;
     align-items: center;
-    padding: 0 20px;
-    background-color: #333;
+    align-self: center;
+
+    background-color: #31303273;
+    width: 50%;
+    border-radius: 25px;
 }
 
 .nav-links{
@@ -38,29 +45,34 @@ nav{
 }
 
 .nav-links a{
-    display: block;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
     padding: 30px 16px;
-    color: white;
+    margin-left: 5px;
+    margin-right: 5px;
+    width: 120px;
+    color: #F7EBE8;
     text-decoration: none;
-    font-size: 16px;
-    font-family: TT Interphases;;
-    text-transform: uppercase;
+    font-size: 24px;
+    font-family: Anonymous Pro;
     transition: all ease-in-out 0.3s;
+    border-radius: 50px;
 }
 
 .nav-links a:hover{
-    background-color: #bf0000;
+    background-color: #E54B4B;
 }
 
 .nav-links .nav-cta-button{
     padding: 10px 18px;
     margin-left: 16px;
-    border: #ffffff solid 2px;
-    border-radius: 50px;
+    border: #F7EBE8 solid 2px;
 }
 
 .nav-links .nav-cta-button:hover{
-    background-color: #bf0000;
+    background-color: #E54B4B;
 }
 
 .hamburger {
@@ -72,8 +84,121 @@ nav{
 .hamburger .bar{
     flex-basis: 100%;
     height: 4px;
-    background-color: white;
+    background-color: #F7EBE8;
     margin: 3px;
+}
+
+.home-page{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: stretch;
+}
+
+.home-info{
+    display: flex;
+    align-items: flex-start;
+    flex-direction: row;
+}
+
+.header {
+    font-family: Anonymous Pro;
+    font-size: 32px;
+    color: #9E9694;
+    text-align: left;
+    
+    width: fit-content;
+    height: fit-content;
+    margin-bottom: -50px;
+}
+
+.name {
+    font-family: Anonymous Pro;
+    background: linear-gradient(to right, #9E9694, #E54B4B);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    text-align: center;
+    padding-bottom: 10px;
+    padding-left: 10px;
+}
+
+
+.core-paragraph{
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    flex-direction: column;
+    align-content: flex-start;
+    justify-content: flex-start;
+    align-items: flex-start;
+
+    font-family: Anonymous Pro;
+    font-size: 20px;
+    color: #E54B4B;
+    text-align: justify;
+
+    margin: 10%;
+    width: 80%;
+}
+
+.social-media-links{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    align-content: flex-start;
+
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 10px;
+
+    width: fit-content;
+    height: fit-content;
+    
+}
+
+.icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 36px;
+    margin: 10px;
+    color: #1E1E24;
+}
+
+.icon:link, .icon:visited{
+    color: #9E9694;
+    width: 100%;
+    height: 100%;
+}
+
+.icon:hover{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:#E54B4B;
+    transform: scale(1.1);
+}
+
+.image-container{
+    position: absolute;
+    z-index: 0;
+    right: 0;
+    width: 75%;
+    height: 100%;
+}
+
+.image-container img{
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+
+    -webkit-mask-image: linear-gradient(to left, black 40%, transparent 100%);
+    mask-image: linear-gradient(to left, black 40%, transparent 100%);
 }
 
 @media (max-width: 768px) {
