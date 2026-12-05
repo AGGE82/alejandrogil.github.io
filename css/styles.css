@@ -113,6 +113,18 @@ nav{
     margin-bottom: -50px;
 }
 
+.header-smorge {
+    font-family: Anonymous Pro;
+    background: linear-gradient(to top, #eab981 45%, #b8151e, #2b0208);
+    font-size: 60px;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    text-align: center;
+    padding-bottom: 10px;
+    padding-left: 10px;
+}
+
 .name {
     font-family: Anonymous Pro;
     background: linear-gradient(to right, #9E9694, #E54B4B);
