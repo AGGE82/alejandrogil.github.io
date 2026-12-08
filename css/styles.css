@@ -27,14 +27,14 @@ nav{
     bottom: 16px;
 
     display: flex;
-    flex-direction: row-reverse;
+    flex-direction: row;
     justify-content: space-around;
     align-content: center;
     align-items: center;
     align-self: center;
 
     background-color: #31303273;
-    width: 50%;
+    padding: 0.2cm 1cm;
     border-radius: 25px;
 }
 
@@ -100,6 +100,15 @@ nav{
     display: flex;
     align-items: flex-start;
     flex-direction: row;
+}
+
+.skills-page{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    min-height: stretch;
 }
 
 .header {
@@ -200,6 +209,35 @@ nav{
     width: 80%;
 }
 
+.core-paragraph-skills{
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Anonymous Pro;
+    font-size: 20px;
+    color: #E54B4B;
+    text-align: center;
+    line-height: 40px;
+
+    margin: 10% 1em 10%;
+    width: 80%;
+    padding-right: 20px;
+
+    background-color: #1E1E24;
+    background: transparent radial-gradient(circle at left, #1E1E24, #1E1E24 80%, transparent 100%);
+    border-radius: 25px;
+}
+
+.core-paragraph-skills h2{
+    margin: 1cm 15% 0.75cm;
+}
+
 .social-media-links{
     display: flex;
     justify-content: flex-start;
@@ -246,6 +284,70 @@ nav{
     height: 100%;
 }
 
+.skills-container{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    align-content: space-between;
+
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 30px;
+
+    width: fit-content;
+    height: fit-content;
+    
+    margin: 0 2em;
+}
+
+.icon-skill{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 72px;
+    margin: 10px;
+    color: #9E9694;
+}
+
+.icon-skill:hover{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:#E54B4B;
+    transform: scale(1.1);
+}
+
+.icon-skill-csharp{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+    fill: currentColor;
+    color: #9E9694;
+    
+    width: 72px;
+    height: 72px;
+
+    object-fit: contain;
+}
+
+.icon-skill-csharp:hover{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    fill: currentColor;
+    color:#E54B4B;
+    transform: scale(1.1);
+}
+
+.image-container{
+    position: absolute;
+    z-index: 0;
+    right: 0;
+    width: 75%;
+    height: 100%;
+}
+
 .image-container img{
     width: 100%;
     height: 100%;
@@ -280,7 +382,7 @@ nav{
     color: #E54B4B;
 }
 
-@media (max-width: 768px) {
+/*@media (max-width: 768px) {
     
     nav {
         flex-wrap: wrap;
@@ -321,4 +423,4 @@ nav{
         display: flex;
         flex-wrap: wrap;
     }
-}
+}*/
