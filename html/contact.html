@@ -6,25 +6,53 @@
         <meta name='viewport'content="width=device-width, initialscale=1.0"/>
         <link rel="stylesheet" href="../css/styles.css">
         <link rel="icon" type="image/x-icon" href="../media/AG (1).ico">
+        <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js">
+        </script>
+            <script type="text/javascript">
+            (function(){
+                emailjs.init({
+                    publicKey: "034rz02QwwqEdceZO",
+                });
+            })();
+        </script>
+        <script src="../js/email.js"></script>
     </head>
     <body>
-        <section class="home-page">
-            <div class="home-info">
-                <div class="core-paragraph">
-                    <div class="header">
-                        <h1>
-                            Hello, 
-                            <span class="name"> I'm Alejandro Gil</span>
-                        </h1>
-                    </div>
-                    <div>
-                        <h2>
-                            Associate Programmer & Informatics Engineer
-                        </h2>
-                    </div>
+        <section class="contact-page">
+            <div class="core-paragraph-contact">
+                <div class="header-contact">
+                    <h1>
+                        <span class="name">Contact Me:</span>
+                    </h1>
                 </div>
-                <div class="image-container">
-                        <img src="../media/GD82-8.jpg" alt="Headshot">
+                <a href="https://www.linkedin.com/in/alejandrogilgallego/" class="linkedin-contact" target="_blank" rel="noreferrer">
+                    <h2>
+                        Feel free to approach through LinkedIn!
+                    </h2>   
+                    <div class="linkedin-icon-contact">
+                        <i class="fa-brands fa-square-linkedin"></i>
+                    </div> 
+                </a> 
+                <h2>
+                    Or send me an email!
+                </h2> 
+                <div class="mail">
+                    <div class="name-email">
+                        <input type="text" id="name" placeholder="Your name">
+                        <input type="text" id="email" placeholder="Your email">
+                    </div>
+                    <input class="subject" type="text" id="subject" placeholder="Subject">
+                    <textarea class="message" id="message" placeholder="Message"></textarea>
+                    <a class="send-button-container" type="submit" onclick="sendEmail()">
+                        <h2>
+                            Send
+                        </h2>
+                            <div class="send-button-icon">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div> 
+                        </a>
+                    </div>
                 </div>
             </div>
             <nav class = "nav-links">
