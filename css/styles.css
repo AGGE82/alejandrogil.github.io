@@ -705,6 +705,7 @@ nav{
     position: absolute;
     z-index: 0;
     right: 0;
+    width: 75%;
     height: 100%;
 }
 
